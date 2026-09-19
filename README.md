@@ -1,77 +1,227 @@
-# ApexMuscle
+# ApexMuscle 🦁
 
-## Introduction
+## Mobile Capstone Project
 
-ApexMuscle is a modern iOS fitness companion application designed to help users stay consistent with their fitness goals through workout tracking, calorie management, protein intake guidance, and motivational challenges.
+ApexMuscle is a modern iOS fitness companion application designed to help users manage their fitness journey through workout plans, nutrition guidance, fitness calculators, and profile management.
 
-Many users struggle with maintaining workout consistency, understanding daily nutritional requirements, and staying motivated during their fitness journey. Existing fitness applications can often feel overwhelming for beginners and busy individuals.
-
-ApexMuscle will combine workout tracking, nutrition guidance, progress monitoring, streak systems, and community challenges to encourage users to remain active and engaged in their fitness journey.
+The goal of ApexMuscle is to provide a simple and beginner-friendly fitness experience without making the application unnecessarily complicated.
 
 ---
 
 ## Problem Statement
 
-ApexMuscle aims to solve the following problems:
+Many users struggle with:
 
 - Workout inconsistency
 - Lack of motivation
-- Difficulty tracking progress
-- Confusion regarding calorie and protein requirements
-- Understanding what foods are needed to reach protein goals
+- Difficulty understanding fitness progress
+- Confusion about daily calorie requirements
+- Confusion about daily protein requirements
+- Difficulty knowing which foods can help reach protein goals
 - Overly complicated fitness applications
 
+ApexMuscle addresses these challenges by combining fitness calculators, nutrition guidance, workout plans, profile management, and a simple user interface in one application.
+
 ---
 
-## General Functionality
+## Main Features
 
-### User Features
-- User Login and Registration
-- User Profiles
-- Secure Authentication
+### User Authentication
 
-### Fitness Features
+- User registration
+- User login
+- Firebase Authentication
+- Authentication state management
+- Logout
+
+### User Profile
+
+- Name
+- Age
+- Weight
+- Height
+- Fitness goal
+- Starting weight
+- BMI calculation
+- Profile data persistence
+
+### Fitness Calculators
+
 - BMI Calculator
 - Daily Protein Requirement Calculator
-- Daily Calorie Requirement Tracking
-- Personalized Nutrition Guidance
-- Protein Goal Suggestions (eggs, chicken, protein shakes, and other food recommendations)
-- Minimum Recommended Protein Shake Intake Guidance
-- Workout Tracking
-- Workout Plans
-- Workout Alternatives for specific exercises
+- Daily Calorie Requirement Calculator
 
-### Motivation Features
-- Workout Streak Tracking
-- Community Challenges
+### Nutrition
+
+- Protein Foods
+- Daily Protein Plan
+- Hydration Guide
+- Protein intake guidance
+- Protein food recommendations
+
+### Workout Plans
+
+- Beginner Workouts
+- Intermediate Workouts
+- Advanced Workouts
+- Muscle-group workout categories
+- Exercise sets
+- Exercise repetitions
+- Rest-time information
+- Individual exercise images
+
+### Premium Workouts
+
+- Premium workout section
+- Demo premium unlock
+- Advanced workout access after unlocking
+
+### Settings
+
+- Notifications setting
+- Dark Mode
+- About ApexMuscle
+- App version
+- Logout
 
 ---
 
-## Technologies
+## Technology
 
+- Swift
 - SwiftUI
-- SwiftData
+- Xcode
 - Firebase Authentication
-- Firebase Firestore
-- Charts Framework
-- UserNotifications
-- PhotosPicker
-- StoreKit
+- UserDefaults
+- Codable
+- Git
+- GitHub
 
 ---
 
-## Project Status
+## Architecture
 
-🚧 Currently In Development
+ApexMuscle is organized using the MVVM architecture.
 
-This project is being developed as part of the Mobile Capstone course.
 
----
+ApexMuscle
+│
+├── Models
+│   ├── UserProfile.swift
+│   ├── WorkoutModel.swift
+│   └── WorkoutData.swift
+│
+├── ViewModels
+│   └── ProfileStore.swift
+│
+└── Views
+    ├── Authentication
+    ├── Calculators
+    ├── Home
+    ├── Nutrition
+    ├── Payment
+    ├── Profile
+    ├── Settings
+    ├── SplashScreen
+    └── Workouts
+Model
 
-## Developer
+The Models contain the application’s data.
+
+Examples include:
+
+* UserProfile
+* Workout models
+* Workout data
+
+ViewModel
+
+ProfileStore manages the user’s profile information.
+
+It:
+
+* Holds profile data
+* Publishes profile changes
+* Saves profile information
+* Loads saved profile information
+
+Views
+
+SwiftUI Views provide the application’s user interface and allow users to interact with the different features.
+
+⸻
+
+Data Persistence
+
+ApexMuscle uses Codable and UserDefaults to save the user’s profile information locally.
+
+This allows profile information to remain available when the application is closed and reopened.
+
+⸻
+
+Authentication
+
+ApexMuscle uses Firebase Authentication for user account management.
+
+Users can:
+
+1. Create an account
+2. Log in
+3. Use the application
+4. Log out
+
+The application also monitors the user’s authentication state to determine whether the login screen or main application should be displayed.
+
+⸻
+
+Dark Mode
+
+ApexMuscle includes a Dark Mode setting.
+
+The user’s Dark Mode preference is stored using @AppStorage, allowing the application to switch between Light Mode and Dark Mode.
+
+⸻
+
+Project Structure
+
+The project is organized into separate areas for:
+
+* Models
+* ViewModels
+* Views
+* Authentication
+* Calculators
+* Nutrition
+* Workouts
+* Profile
+* Payment
+* Settings
+* Splash Screen
+
+This organization makes the project easier to understand and maintain.
+
+⸻
+
+Project Status
+
+Completed Mobile Capstone Project
+
+⸻
+
+Future Improvements
+
+Possible future improvements include:
+
+* Workout history tracking
+* Exercise alternatives
+* Progress charts
+* Workout streaks
+* Community challenges
+* Additional nutrition features
+* More advanced workout programs
+
+⸻
+
+Developer
 
 Syed Fahad Rasheed
-
-Mobile Developer Using AI Program
-
-triOS College
